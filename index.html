@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Telegram Mini App: Томогочи</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="app__header">
+        <div>
+          <p class="app__eyebrow">Mini App для Telegram</p>
+          <h1>Томогочи «Бургерчик»</h1>
+        </div>
+        <button id="randomize" class="btn btn--ghost" type="button">Случайный стиль</button>
+      </header>
+
+      <section class="game">
+        <div class="stats">
+          <div class="stat">
+            <span>Настроение</span>
+            <strong id="mood">😊</strong>
+          </div>
+          <div class="stat">
+            <span>Сытость</span>
+            <strong id="hunger">80%</strong>
+          </div>
+          <div class="stat">
+            <span>Энергия</span>
+            <strong id="energy">65%</strong>
+          </div>
+        </div>
+
+        <div class="pet-card">
+          <div class="pet" id="pet" aria-label="Главный персонаж">
+            <div class="pet__shadow"></div>
+            <div class="pet__body">
+              <div class="pet__face">
+                <div class="pet__eye"></div>
+                <div class="pet__eye"></div>
+                <div class="pet__mouth"></div>
+              </div>
+            </div>
+            <div class="pet__accessory" id="accessory"></div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <div class="control">
+            <label for="bodyColor">Цвет</label>
+            <div class="control__row">
+              <button class="swatch" data-color="#ffb703" aria-label="Желтый" type="button"></button>
+              <button class="swatch" data-color="#90e0ef" aria-label="Голубой" type="button"></button>
+              <button class="swatch" data-color="#f77f00" aria-label="Оранжевый" type="button"></button>
+              <button class="swatch" data-color="#d6ccc2" aria-label="Бежевый" type="button"></button>
+              <button class="swatch" data-color="#b8f2e6" aria-label="Мятный" type="button"></button>
+            </div>
+          </div>
+          <div class="control">
+            <label for="accessorySelect">Аксессуар</label>
+            <select id="accessorySelect">
+              <option value="none">Без аксессуара</option>
+              <option value="hat">Кепка</option>
+              <option value="glasses">Очки</option>
+              <option value="bow">Бантик</option>
+            </select>
+          </div>
+          <div class="control">
+            <label for="moodSelect">Настроение</label>
+            <select id="moodSelect">
+              <option value="😊">Весёлый</option>
+              <option value="😴">Сонный</option>
+              <option value="😎">Крутой</option>
+              <option value="🥳">Праздничный</option>
+              <option value="😋">Голодный</option>
+            </select>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
